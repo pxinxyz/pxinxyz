@@ -1,30 +1,27 @@
-### 👋 Hello
+# PXIN
 
-I'm PXIN, a systems developer working across low-level programming and agent infrastructure.
+I build Windows systems software and tools for AI coding agents.
+My work covers reverse engineering, debugging, graphics, and code analysis.
 
-### About Me
+## Projects
 
-- **Languages:** Rust, C++, C#, TypeScript/JavaScript, Python, Lua, PowerShell and more
-- **Experience:** Building low-level systems, debuggers, and MCP servers
-- **Interests:** Reverse engineering, Windows internals, and retrieval / agent tooling
+| Project | Purpose |
+| --- | --- |
+| [Tacita](https://github.com/pxinxyz/Tacita) | A Rust GUI framework with Unicode editing, layout, C integration, and D3D11 and D3D12 renderers. |
+| [Delver](https://github.com/RestrictedWTF/Delver) | A Code - OSS workbench for binary analysis, decompilation, and recorded investigations. |
+| [Umbra](https://github.com/RestrictedWTF/umbra) | A Rust MCP server that exposes Windows debugging through Microsoft's `dbgeng` engine. |
+| [Transcend](https://github.com/pxinxyz/Transcend) | A Rust MCP server for code search, syntax analysis, file changes, and terminal sessions. |
+| [Hyper-V MCP](https://github.com/RestrictedWTF/hyper-v-mcp-rs) | A Rust MCP server for Hyper-V management and guest operations through PowerShell Direct. |
+| [React Observability Demo](https://github.com/pxinxyz/react-observability-demo) | A React dashboard that records browser telemetry and displays simulated service data. |
 
-### Work & Projects
+## Other work
 
-- Building Tacita — #![no_std], renderer-agnostic immediate-mode GUI, zero-alloc steady-state with D3D11/D3D12 backends for overlay injection
-- Building Umbra — Windows debugging platform with MCP frontend, wrapping dbgeng COM engine as structured, typed objects
-- Building Hyper-V MCP — production Hyper-V management as a typed MCP server, full PowerShell module exposed via stdio with a persistent sidecar
-- Building Vanquish — local neuro-symbolic corrective retrieval-augmented runtime/engine, GPU-accelerated, grounding agents in graded, line-cited context with deterministic routing
-- Building Transcend — agent-native CLI skill framework normalizing raw terminal output into typed JSON contracts via MCP
-- Building Chiron — dataset synthesis framework for recursive self-improvement via teacher-model panels and TEACHER.md protocol
-- Building Fracture — zero-copy Rust crypto trading engine, lock-free and zero-alloc hot path with OFQL policy and deterministic execution
+- [Dark Paint](https://github.com/pxinxyz/mspaint-dark) adds a dark interface to Microsoft Paint through Windhawk.
+- [Thoth](https://github.com/pxinxyz/Thoth) contains operating directives for AI coding agents.
+- [Grimoire](https://github.com/RestrictedWTF/grimoire) contains Markdown conversions of systems documentation.
 
-### Content & Community
+## Contact
 
-- Publishing systems research and project breakdowns
-- Active in low-level and developer communities
-
-### Contact
-
-- **Discord:** pxin
-- **GitHub:** pxinxyz / RestrictedWTF
-- **Projects:** [Tacita](https://github.com/pxinxyz/Tacita) / [Umbra](https://github.com/RestrictedWTF/umbra) / [Hyper-V MCP](https://github.com/RestrictedWTF/hyper-v-mcp-rs)
+- Discord: `pxin`
+- GitHub: [pxinxyz](https://github.com/pxinxyz)
+- Organization: [RestrictedWTF](https://github.com/RestrictedWTF)
