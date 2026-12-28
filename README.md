@@ -1,31 +1,7 @@
 <div align="center">
+<img width="1448" height="582" alt="image" src="https://github.com/user-attachments/assets/c350a23d-4531-4c01-8c2f-b9bf33150e53" />
 
-# PXIN
-
-I build Windows systems software and tools for AI coding agents.
-My work covers reverse engineering, debugging, graphics, and code analysis.
-
-## Projects
-
-**[Tacita](https://github.com/pxinxyz/Tacita)** — A Rust GUI framework with Unicode editing, layout, C integration, and D3D11 and D3D12 renderers.
-
-**[Delver](https://github.com/RestrictedWTF/Delver)** — A Code-OSS workbench for binary analysis, decompilation, and recorded investigations.
-
-**[Umbra](https://github.com/RestrictedWTF/umbra)** — A Rust MCP server that exposes Windows debugging through Microsoft's `dbgeng` engine.
-
-**[Transcend](https://github.com/pxinxyz/Transcend)** — A Rust MCP server for code search, syntax analysis, file changes, and terminal sessions.
-
-**[Hyper-V MCP](https://github.com/RestrictedWTF/hyper-v-mcp-rs)** — A Rust MCP server for Hyper-V management and guest operations through PowerShell Direct.
-
-**[React Observability Demo](https://github.com/pxinxyz/react-observability-demo)** — A React dashboard that records browser telemetry and displays simulated service data.
-
-
-## Other work
-
-**[Dark Paint](https://github.com/pxinxyz/mspaint-dark)** — Adds a dark interface to Microsoft Paint through Windhawk.<br>
-**[Thoth](https://github.com/pxinxyz/Thoth)** — Contains operating directives for AI coding agents.<br>
-**[Grimoire](https://github.com/RestrictedWTF/grimoire)** — Contains Markdown conversions of systems documentation.
-
+[Delver](https://github.com/RestrictedWTF/Delver) · [Umbra](https://github.com/RestrictedWTF/umbra) · [Transcend](https://github.com/pxinxyz/Transcend) · [Hyper-V MCP](https://github.com/RestrictedWTF/hyper-v-mcp-rs)
 
 ## Contact
 
